@@ -1,0 +1,31 @@
+{
+  "pr_number": 184,
+  "repo": "mkabdullahi/payments-api",
+  "environment": "production",
+  "findings": [
+    {
+      "id": "SAST-101",
+      "severity": "critical",
+      "cwe": "CWE-89",
+      "file": "app/queries.py",
+      "in_test_code": false,
+      "summary": "Unsanitized string interpolation in SQL query"
+    },
+    {
+      "id": "DEP-204",
+      "severity": "high",
+      "cwe": "CWE-1321",
+      "file": "tests/mocks/helper.js",
+      "in_test_code": true,
+      "summary": "Prototype pollution warning in dev-only mock dependency"
+    },
+    {
+      "id": "SEC-309",
+      "severity": "high",
+      "cwe": "CWE-798",
+      "file": "config/settings.py",
+      "in_test_code": false,
+      "summary": "Possible hardcoded API token literal"
+    }
+  ]
+}
